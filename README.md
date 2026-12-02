@@ -7,8 +7,8 @@ This project presents an interactive **Sales Analysis Dashboard** created using 
 The dashboard uses PivotTables, PivotCharts, KPI cards, and interactive slicers to make business data easier to understand.
 
 ## Dashboard Preview
+<img width="1488" height="793" alt="image" src="https://github.com/user-attachments/assets/3e44380a-5daf-4c88-86f2-c93771f948aa" />
 
-![Excel Sales Dashboard](Dashboard_image.png)
 
 ## Key Performance Indicators (KPIs)
 
