@@ -75,6 +75,3 @@ These filters allow users to explore different segments of the sales data.
 5. Evaluate regional business performance.
 6. Explore sales performance using interactive filters.
 
-
-
-⭐ If you find this project useful, consider giving this repository a star!
